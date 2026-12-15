@@ -1,0 +1,4 @@
+R_DEF: Internal format may change without notice
+local
+drawable store_logo
+mipmap ic_launcher

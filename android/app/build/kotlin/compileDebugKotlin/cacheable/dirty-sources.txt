@@ -1,0 +1,1 @@
+C:\Users\sj-alumno\Desktop\tienda\android\app\src\main\java\cl\simon\app\MainActivity.kt
